@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Trimurti pathology sewa </title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0b1e3d;
+    --navy-mid: #162d52;
+    --teal: #00a896;
+    --teal-light: #02c9b3;
+    --cream: #f8f5f0;
+    --cream-dark: #ede9e2;
+    --red-accent: #e84545;
+    --text-dark: #111827;
+    --text-muted: #6b7280;
+    --white: #ffffff;
+    --gold: #c9a84c;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: var(--navy);
+    padding: 0 4rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px;
+  }
+
+  .logo-mark {
+    width: 38px; height: 38px;
+    background: var(--teal);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .logo-mark svg { width: 20px; height: 20px; }
+
+  .logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--white);
+    letter-spacing: 0.01em;
+  }
+
+  .logo-text span { color: var(--teal-light); }
+
+  nav ul {
+    list-style: none;
+    display: flex; gap: 2rem;
+  }
+
+  nav ul a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+  }
+
+  nav ul a:hover { color: var(--teal-light); }
+
+  .nav-cta {
+    background: var(--teal);
+    color: var(--white) !important;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--teal-light) !important; color: var(--navy) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 100px 4rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    border: 1px solid rgba(0,168,150,0.12);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(0,168,150,0.08);
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(0,168,150,0.15);
+    border: 1px solid rgba(0,168,150,0.3);
+    color: var(--teal-light);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 2rem;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--teal-light);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+  }
+
+  .hero h1 em {
+    font-style: normal;
+    color: var(--teal-light);
+  }
+
+  .hero p {
+    color: rgba(255,255,255,0.65);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+  }
+
+  .hero-actions {
+    display: flex; gap: 1rem; align-items: center;
+  }
+
+  .btn-primary {
+    background: var(--teal);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+
+  .btn-primary:hover { background: var(--teal-light); color: var(--navy); transform: translateY(-1px); }
+
+  .btn-outline {
+    color: rgba(255,255,255,0.8);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, color 0.2s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: var(--teal-light); color: var(--teal-light); }
+
+  .hero-stats {
+    display: flex; gap: 3rem;
+    margin-top: 3.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--white);
+    font-weight: 600;
+  }
+
+  .stat-num span { color: var(--teal-light); }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.45);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 3px;
+  }
+
+  /* Hero visual panel */
+  .hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-card-stack {
+    position: relative;
+    width: 360px;
+  }
+
+  .info-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 1.5rem;
+    backdrop-filter: blur(10px);
+  }
+
+  .info-card + .info-card {
+    margin-top: 1rem;
+  }
+
+  .card-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--teal-light);
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+  }
+
+  .result-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .result-row:last-child { border-bottom: none; }
+
+  .result-name { font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+
+  .result-val { font-size: 0.85rem; font-weight: 500; }
+
+  .val-normal { color: #4ade80; }
+  .val-high { color: #f87171; }
+  .val-low { color: #fbbf24; }
+
+  .result-ref { font-size: 0.72rem; color: rgba(255,255,255,0.35); }
+
+  .turn-time {
+    display: flex; align-items: center; gap: 10px;
+    margin-top: 0.5rem;
+  }
+
+  .turn-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--teal-light);
+  }
+
+  .turn-text { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+
+  /* ── SECTION WRAPPER ── */
+  .section {
+    padding: 5rem 4rem;
+  }
+
+  .section-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--teal);
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: var(--navy);
+  }
+
+  .section-subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 560px;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    background: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+  }
+
+  .feature-item {
+    padding: 1.25rem;
+    border: 1px solid var(--cream-dark);
+    border-radius: 12px;
+    background: var(--cream);
+    transition: border-color 0.2s, transform 0.15s;
+  }
+
+  .feature-item:hover { border-color: var(--teal); transform: translateY(-2px); }
+
+  .feature-icon {
+    width: 40px; height: 40px;
+    background: rgba(0,168,150,0.1);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+  }
+
+  .feature-item h4 { font-size: 0.9rem; font-weight: 500; margin-bottom: 4px; color: var(--navy); }
+  .feature-item p { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; }
+
+  .about-right { position: relative; }
+
+  .about-image-block {
+    background: var(--navy);
+    border-radius: 20px;
+    overflow: hidden;
+    height: 420px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+
+  .lab-illustration {
+    text-align: center;
+    color: white;
+  }
+
+  .lab-illustration svg { width: 180px; height: 180px; opacity: 0.9; }
+
+  .cert-badge {
+    position: absolute;
+    bottom: -20px; left: -20px;
+    background: var(--white);
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    display: flex; gap: 10px; align-items: center;
+  }
+
+  .cert-icon { font-size: 1.8rem; }
+  .cert-text { font-size: 0.8rem; color: var(--text-muted); }
+  .cert-text strong { display: block; font-size: 0.9rem; color: var(--navy); }
+
+  /* ── BLOOD TESTS ── */
+  .tests-section { background: var(--cream); }
+
+  .tests-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-bottom: 3rem;
+  }
+
+  .test-category {
+    margin-bottom: 3rem;
+  }
+
+  .category-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--navy);
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--teal);
+    margin-bottom: 1.5rem;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .category-icon {
+    width: 32px; height: 32px;
+    background: var(--teal);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    color: white;
+    font-size: 0.9rem;
+  }
+
+  .tests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+
+  .test-card {
+    background: var(--white);
+    border: 1px solid #e8e4dc;
+    border-radius: 12px;
+    padding: 1.25rem;
+    transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+    cursor: default;
+  }
+
+  .test-card:hover {
+    border-color: var(--teal);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,168,150,0.08);
+  }
+
+  .test-card-header {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    margin-bottom: 0.75rem;
+  }
+
+  .test-name { font-weight: 500; font-size: 0.95rem; color: var(--navy); line-height: 1.3; }
+
+  .test-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--teal);
+    font-weight: 600;
+    white-space: nowrap;
+    margin-left: 8px;
+  }
+
+  .test-abbr {
+    font-size: 0.72rem;
+    background: rgba(0,168,150,0.1);
+    color: var(--teal);
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+  }
+
+  .test-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 0.75rem; }
+
+  .test-meta {
+    display: flex; gap: 1rem;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  .test-meta-item { display: flex; align-items: center; gap: 4px; }
+
+  /* ── PACKAGES ── */
+  .packages-section { background: var(--navy); padding: 5rem 4rem; }
+
+  .packages-section .section-title { color: var(--white); }
+  .packages-section .section-label { color: var(--teal-light); }
+  .packages-section .section-subtitle { color: rgba(255,255,255,0.55); }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .package-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: border-color 0.2s, background 0.2s;
+    position: relative;
+  }
+
+  .package-card:hover {
+    border-color: rgba(0,200,178,0.4);
+    background: rgba(255,255,255,0.07);
+  }
+
+  .package-card.featured {
+    border-color: var(--teal);
+    background: rgba(0,168,150,0.1);
+  }
+
+  .featured-tag {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--teal);
+    color: var(--white);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 100px;
+    white-space: nowrap;
+  }
+
+  .pkg-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+
+  .pkg-price {
+    display: flex; align-items: baseline; gap: 4px;
+    margin-bottom: 1.5rem;
+  }
+
+  .pkg-price-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--teal-light);
+    font-weight: 600;
+  }
+
+  .pkg-price-currency {
+    font-size: 1rem;
+    color: var(--teal-light);
+    align-self: flex-start;
+    margin-top: 8px;
+  }
+
+  .pkg-price-period { font-size: 0.8rem; color: rgba(255,255,255,0.4); margin-left: 4px; }
+
+  .pkg-tests {
+    list-style: none;
+    margin-bottom: 2rem;
+  }
+
+  .pkg-tests li {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.7);
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .pkg-tests li:last-child { border-bottom: none; }
+
+  .check-icon {
+    width: 16px; height: 16px;
+    background: rgba(0,168,150,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    color: var(--teal-light);
+    font-size: 0.65rem;
+  }
+
+  .pkg-count {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 0.5rem;
+  }
+
+  .btn-pkg {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: 1px solid rgba(0,168,150,0.4);
+    color: var(--teal-light);
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .btn-pkg:hover { background: var(--teal); color: var(--white); border-color: var(--teal); }
+
+  .btn-pkg-solid {
+    background: var(--teal);
+    color: var(--white);
+    border-color: var(--teal);
+  }
+
+  .btn-pkg-solid:hover { background: var(--teal-light); color: var(--navy); }
+
+  /* ── HOW IT WORKS ── */
+  .how-section { background: var(--white); padding: 5rem 4rem; }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+    position: relative;
+  }
+
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 28px; left: 80px; right: 80px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--teal) 0%, var(--teal) 100%);
+    opacity: 0.2;
+  }
+
+  .step { text-align: center; position: relative; }
+
+  .step-num {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--teal-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.25rem;
+    border: 2px solid rgba(0,168,150,0.3);
+  }
+
+  .step h4 { font-size: 1rem; font-weight: 500; color: var(--navy); margin-bottom: 0.5rem; }
+  .step p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+
+  /* ── CONTACT ── */
+  .contact-section {
+    background: var(--cream);
+    padding: 5rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+  }
+
+  .contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--navy);
+    margin-bottom: 1.5rem;
+  }
+
+  .contact-row {
+    display: flex; gap: 1rem; align-items: flex-start;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--cream-dark);
+  }
+
+  .contact-row:last-child { border-bottom: none; }
+
+  .contact-icon-box {
+    width: 40px; height: 40px;
+    background: var(--navy);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .contact-icon-box svg { width: 18px; height: 18px; color: var(--teal-light); }
+
+  .contact-row-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-muted); margin-bottom: 3px; }
+  .contact-row-val { font-size: 0.95rem; color: var(--navy); font-weight: 400; line-height: 1.5; }
+
+  .booking-form {
+    background: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-radius: 16px;
+    padding: 2rem;
+  }
+
+  .booking-form h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--navy);
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group { margin-bottom: 1rem; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--cream-dark);
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    color: var(--navy);
+    background: var(--cream);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus { border-color: var(--teal); }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+  .btn-book {
+    width: 100%;
+    background: var(--teal);
+    color: var(--white);
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 0.5rem;
+  }
+
+  .btn-book:hover { background: var(--navy); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.55);
+    padding: 3rem 4rem;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .footer-brand p { font-size: 0.85rem; line-height: 1.7; margin-top: 1rem; }
+
+  footer h5 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 0.5rem; }
+  footer ul a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+  footer ul a:hover { color: var(--teal-light); }
+
+  .footer-bottom {
+    background: rgba(0,0,0,0.2);
+    padding: 1rem 4rem;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+
+  .footer-bottom p { font-size: 0.8rem; color: rgba(255,255,255,0.35); }
+
+  .accred-badges { display: flex; gap: 1rem; }
+
+  .accred-badge {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.05em;
+  }
+
+  /* ── SECTION DIVIDER ── */
+  .divider-bar {
+    height: 4px;
+    background: linear-gradient(90deg, var(--navy) 0%, var(--teal) 50%, var(--navy) 100%);
+  }
+
+  /* ── REFERENCE TABLE ── */
+  .ref-section { background: var(--white); padding: 5rem 4rem; }
+
+  .ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+    font-size: 0.875rem;
+  }
+
+  .ref-table th {
+    background: var(--navy);
+    color: rgba(255,255,255,0.85);
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+
+  .ref-table th:first-child { border-radius: 8px 0 0 0; }
+  .ref-table th:last-child { border-radius: 0 8px 0 0; }
+
+  .ref-table td {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--cream-dark);
+    color: var(--text-dark);
+    vertical-align: top;
+  }
+
+  .ref-table tr:nth-child(even) td { background: var(--cream); }
+  .ref-table tr:hover td { background: rgba(0,168,150,0.04); }
+
+  .ref-table td strong { color: var(--navy); font-weight: 500; }
+
+  .range-pill {
+    display: inline-block;
+    background: rgba(0,168,150,0.1);
+    color: var(--teal);
+    font-size: 0.75rem;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-weight: 500;
+  }
+
+  .tag-high { background: rgba(232,69,69,0.1); color: #c0392b; }
+  .tag-low { background: rgba(201,168,76,0.1); color: #9e7b28; }
+
+  /* Utility */
+  .text-teal { color: var(--teal); }
+  .mt-1 { margin-top: 0.5rem; }
+  .mt-2 { margin-top: 1rem; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round">
+        <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+      </svg>
+    </div>
+    <div class="logo-text">Trimurti <span>Pathology </span>Sewa </div>
+  </div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#tests">Blood Tests</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#reference">Reference</a></li>
+    <li><a href="#contact" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    
+    <h1>Trimurti<br/>Pathology Sewa for<br/><em>Better Health</em></h1>
+    <p>State-of-the-art blood analysis with same-day results. Trusted by 5000+ patients across Nepal for accurate, affordable lab testing.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Book an Appointment</a>
+      <a href="#tests" class="btn-outline">View All Tests</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">50<span>k+</span></div>
+        <div class="stat-label">Patients Served</div>
+      </div>
+      <div>
+        <div class="stat-num">200<span>+</span></div>
+        <div class="stat-label">Test Types</div>
+      </div>
+      <div>
+        <div class="stat-num">4<span>hr</span></div>
+        <div class="stat-label">Avg Turnaround</div>
+      </div>
+      <div>
+        <div class="stat-num">99<span>%</span></div>
+        <div class="stat-label">Accuracy Rate</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+      <div class="info-card">
+        <div class="card-label">Complete Blood Count — Today</div>
+        <div class="result-row">
+          <span class="result-name">Hemoglobin</span>
+          <span class="result-val val-normal">14.2 g/dL</span>
+          <span class="result-ref">13.5–17.5</span>
+        </div>
+        <div class="result-row">
+          <span class="result-name">WBC Count</span>
+          <span class="result-val val-high">11.2 ×10³/μL</span>
+          <span class="result-ref">4.5–10.5</span>
+        </div>
+        <div class="result-row">
+          <span class="result-name">Platelets</span>
+          <span class="result-val val-normal">245 ×10³/μL</span>
+          <span class="result-ref">150–400</span>
+        </div>
+        <div class="result-row">
+          <span class="result-name">Hematocrit</span>
+          <span class="result-val val-normal">42.5%</span>
+          <span class="result-ref">38.3–48.6</span>
+        </div>
+        <div class="result-row">
+          <span class="result-name">RBC Count</span>
+          <span class="result-val val-low">3.9 ×10⁶/μL</span>
+          <span class="result-ref">4.2–5.4</span>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="card-label">Report Status</div>
+        <div class="turn-time">
+          <div class="turn-dot"></div>
+          <span class="turn-text">Results ready in 3 to 4 hr</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider-bar"></div>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="about-left">
+    <div class="section-label">About Our Lab</div>
+    <h2 class="section-title">Where Science Meets <em class="text-teal">Accuracy</em></h2>
+    <p class="section-subtitle">Trimurti pathology sewa has been a trusted name in clinical laboratory services for over 25 years.</p>
+
+    <div class="about-features">
+      <div class="feature-item">
+        <div class="feature-icon">🔬</div>
+        <h4>Advanced Equipment</h4>
+        
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🏥</div>
+        <h4>NABL Accredited</h4>
+        >
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📱</div>
+        <h4>Digital Reports</h4>
+        <p>Instant results via SMS, email and patient portal</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🚗</div>
+        <h4>Home Collection</h4>
+        <p>Certified phlebotomists visit your home at no extra charge</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-right">
+    <div class="about-image-block">
+      <div class="lab-illustration">
+        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Flask -->
+          <rect x="85" y="30" width="30" height="50" rx="4" fill="rgba(0,200,178,0.3)" stroke="rgba(0,200,178,0.7)" stroke-width="1.5"/>
+          <path d="M75 80 L60 130 Q58 145 75 150 H125 Q142 145 140 130 L125 80 Z" fill="rgba(0,200,178,0.15)" stroke="rgba(0,200,178,0.6)" stroke-width="1.5"/>
+          <ellipse cx="100" cy="135" rx="25" ry="10" fill="rgba(232,69,69,0.4)"/>
+          <!-- Bubbles -->
+          <circle cx="90" cy="120" r="4" fill="rgba(232,69,69,0.5)"/>
+          <circle cx="105" cy="112" r="3" fill="rgba(232,69,69,0.4)"/>
+          <circle cx="95" cy="105" r="2" fill="rgba(232,69,69,0.3)"/>
+          <!-- Label lines -->
+          <line x1="145" y1="100" x2="170" y2="85" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <text x="172" y="82" fill="rgba(255,255,255,0.6)" font-size="10" font-family="sans-serif">CBC</text>
+          <line x1="60" y1="120" x2="35" y2="110" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+          <text x="8" y="113" fill="rgba(255,255,255,0.6)" font-size="10" font-family="sans-serif">RBC</text>
+        </svg>
+        <p style="color:rgba(255,255,255,0.5); font-size:0.85rem; margin-top:1rem;">Analytical Laboratory</p>
+      </div>
+    </div>
+    
+    </div>
+  </div>
+</section>
+
+<!-- BLOOD TESTS -->
+<section class="section tests-section" id="tests">
+  <div class="tests-header">
+    <div>
+      <div class="section-label">Blood Test Types</div>
+      <h2 class="section-title">Complete Range of Blood Tests</h2>
+    </div>
+    <p style="max-width:320px; color:var(--text-muted); font-size:0.85rem; line-height:1.6; text-align:right;">All tests performed in our accredited lab with certified reagents. Results available within 2-4 hours.</p>
+  </div>
+
+  <!-- 1. CBC -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">🩸</div>
+      Complete Blood Count (CBC) & Hematology
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">CBC</div>
+        <div class="test-card-header">
+          <div class="test-name">Complete Blood Count</div>
+         
+        </div>
+        <p class="test-desc">Measures red blood cells, white blood cells, hemoglobin, hematocrit, and platelets. Foundation of most diagnostic workups.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">CBC + DIFF</div>
+        <div class="test-card-header">
+          <div class="test-name">CBC with Differential</div>
+         
+        </div>
+        <p class="test-desc">Includes CBC plus 5-part WBC differential (neutrophils, lymphocytes, monocytes, eosinophils, basophils).</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">ESR</div>
+        <div class="test-card-header">
+          <div class="test-name">Erythrocyte Sedimentation Rate</div>
+          
+        </div>
+        <p class="test-desc">Measures how quickly red blood cells settle. Elevated ESR indicates inflammation, infection, or autoimmune conditions.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 2 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">PBF</div>
+        <div class="test-card-header">
+          <div class="test-name">Peripheral Blood Film</div>
+          
+        </div>
+        <p class="test-desc">Microscopic examination of blood cells. Detects abnormal cell morphology, malaria parasites, and blood disorders.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Hb Elec</div>
+        <div class="test-card-header">
+          <div class="test-name">Hemoglobin Electrophoresis</div>
+          
+        </div>
+        <p class="test-desc">Identifies hemoglobin variants — sickle cell trait, thalassemia, HbC, HbE, and other hemoglobinopathies.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 24 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Retic</div>
+        <div class="test-card-header">
+          <div class="test-name">Reticulocyte Count</div>
+          
+        </div>
+        <p class="test-desc">Measures immature red blood cells. Evaluates bone marrow response to anemia and monitors treatment efficacy.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Biochemistry -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">⚗️</div>
+      Biochemistry & Metabolic Panel
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">FBS / RBS</div>
+        <div class="test-card-header">
+          <div class="test-name">Blood Glucose (Fasting / Random)</div>
+          
+        </div>
+        <p class="test-desc">Screens for diabetes and pre-diabetes. Fasting sample required for FBS. HbA1c recommended alongside for monitoring.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 2 hrs</span>
+          <span class="test-meta-item">💉 Venous / Capillary</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">HbA1c</div>
+        <div class="test-card-header">
+          <div class="test-name">Glycated Hemoglobin</div>
+          
+        </div>
+        <p class="test-desc">Reflects average blood sugar over 2–3 months. Key test for long-term diabetes management and diagnosis.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">LFT</div>
+        <div class="test-card-header">
+          <div class="test-name">Liver Function Test</div>
+          
+        </div>
+        <p class="test-desc">Measures ALT, AST, ALP, GGT, bilirubin, albumin, and total protein. Assesses liver health and function.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">KFT / RFT</div>
+        <div class="test-card-header">
+          <div class="test-name">Kidney Function Test</div>
+          
+        </div>
+        <p class="test-desc">Includes creatinine, urea, uric acid, and eGFR. Evaluates kidney function and screens for chronic kidney disease.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Lipid</div>
+        <div class="test-card-header">
+          <div class="test-name">Lipid Profile</div>
+         
+        </div>
+        <p class="test-desc">Measures total cholesterol, LDL, HDL, triglycerides, and VLDL. Assesses cardiovascular disease risk.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">🍽 12-hr fast</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Electrolytes</div>
+        <div class="test-card-header">
+          <div class="test-name">Serum Electrolytes</div>
+          <
+        </div>
+        <p class="test-desc">Sodium, potassium, chloride, bicarbonate. Essential for monitoring kidney function, hypertension, and fluid balance.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Coagulation -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">🔴</div>
+      Coagulation & Bleeding Studies
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">PT / INR</div>
+        <div class="test-card-header">
+          <div class="test-name">Prothrombin Time / INR</div>
+         
+        </div>
+        <p class="test-desc">Evaluates extrinsic clotting pathway. Essential for warfarin monitoring, liver disease assessment, and pre-surgical clearance.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Citrate tube</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">aPTT</div>
+        <div class="test-card-header">
+          <div class="test-name">Activated Partial Thromboplastin Time</div>
+          
+        </div>
+        <p class="test-desc">Measures intrinsic clotting pathway. Used to monitor heparin therapy and detect hemophilia A and B.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Citrate tube</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">D-Dimer</div>
+        <div class="test-card-header">
+          <div class="test-name">D-Dimer</div>
+          
+        </div>
+        <p class="test-desc">Fibrin degradation marker. Critical for ruling out DVT, pulmonary embolism, and disseminated intravascular coagulation (DIC).</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">BT / CT</div>
+        <div class="test-card-header">
+          <div class="test-name">Bleeding Time / Clotting Time</div>
+        
+        </div>
+        <p class="test-desc">Assesses platelet function and clot formation. Routine pre-operative investigation to screen for bleeding disorders.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 1 hr</span>
+          <span class="test-meta-item">🩹 Finger prick</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Hormones -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">⚡</div>
+      Hormones & Endocrinology
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">TSH</div>
+        <div class="test-card-header">
+          <div class="test-name">Thyroid Stimulating Hormone</div>
+          
+        </div>
+        <p class="test-desc">Primary screening test for thyroid disorders. Elevated TSH indicates hypothyroidism; suppressed TSH suggests hyperthyroidism.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">T3 / T4</div>
+        <div class="test-card-header">
+          <div class="test-name">Free T3 & Free T4</div>
+         
+        </div>
+        <p class="test-desc">Active thyroid hormones. Measured alongside TSH for complete thyroid evaluation and treatment monitoring.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Insulin</div>
+        <div class="test-card-header">
+          <div class="test-name">Fasting Insulin & HOMA-IR</div>
+         
+        </div>
+        <p class="test-desc">Measures fasting insulin to calculate insulin resistance index. Useful in metabolic syndrome and PCOS assessment.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">🍽 Fasting required</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Cortisol</div>
+        <div class="test-card-header">
+          <div class="test-name">Serum Cortisol</div>
+         
+        </div>
+        <p class="test-desc">Evaluates adrenal gland function. Screens for Cushing's syndrome, Addison's disease, and adrenal insufficiency.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">🕗 AM sample best</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">FSH / LH</div>
+        <div class="test-card-header">
+          <div class="test-name">FSH & LH Panel</div>
+         
+        </div>
+        <p class="test-desc">Gonadotropins for fertility evaluation. Assesses ovarian reserve, menopause, and male hypogonadism.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Testosterone</div>
+        <div class="test-card-header">
+          <div class="test-name">Total & Free Testosterone</div>
+          
+        </div>
+        <p class="test-desc">Measures androgen levels. Used for male hypogonadism, female PCOS, infertility workup, and hormone therapy monitoring.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">🕗 AM sample best</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Infection Markers -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">🦠</div>
+      Infection, Immunity & Inflammatory Markers
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">CRP</div>
+        <div class="test-card-header">
+          <div class="test-name">C-Reactive Protein</div>
+          
+        </div>
+        <p class="test-desc">Sensitive acute-phase inflammatory marker. Rises rapidly with bacterial infection, tissue injury, and autoimmune flares.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">hs-CRP</div>
+        <div class="test-card-header">
+          <div class="test-name">High-Sensitivity CRP</div>
+         
+        </div>
+        <p class="test-desc">Ultra-sensitive CRP for cardiovascular risk stratification. Detects low-grade systemic inflammation predictive of cardiac events.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Widal</div>
+        <div class="test-card-header">
+          <div class="test-name">Widal Test (Typhoid)</div>
+          
+        </div>
+        <p class="test-desc">Serological test for Salmonella typhi antibodies. Used in suspected typhoid fever diagnosis in endemic regions.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">MP / Malaria</div>
+        <div class="test-card-header">
+          <div class="test-name">Malaria Antigen (RDT + Smear)</div>
+          
+        </div>
+        <p class="test-desc">Rapid antigen test plus microscopy for Plasmodium falciparum and P. vivax. Essential for febrile illness workup in endemic areas.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 2 hrs</span>
+          <span class="test-meta-item">💉 Venous / Capillary</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">HIV 1/2</div>
+        <div class="test-card-header">
+          <div class="test-name">HIV Antigen-Antibody (4th Gen)</div>
+          
+        </div>
+        <p class="test-desc">4th-generation combo assay detecting HIV p24 antigen + antibodies. Detects infection from ~2 weeks post-exposure.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">🔒 Confidential</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">HBsAg</div>
+        <div class="test-card-header">
+          <div class="test-name">Hepatitis B Surface Antigen</div>
+       
+        </div>
+        <p class="test-desc">Detects active Hepatitis B infection. Positive result indicates acute or chronic HBV infection requiring further workup.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Vitamins & Minerals -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">💊</div>
+      Vitamins, Minerals & Nutritional Markers
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">Vit D</div>
+        <div class="test-card-header">
+          <div class="test-name">Vitamin D (25-OH)</div>
+         
+        </div>
+        <p class="test-desc">Measures 25-hydroxyvitamin D, the storage form. Deficiency linked to bone disease, immune dysfunction, and metabolic disorders.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Vit B12</div>
+        <div class="test-card-header">
+          <div class="test-name">Vitamin B12 (Cobalamin)</div>
+          
+        </div>
+        <p class="test-desc">Screens for B12 deficiency — common cause of megaloblastic anemia, peripheral neuropathy, and cognitive decline.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Iron Studies</div>
+        <div class="test-card-header">
+          <div class="test-name">Serum Iron, TIBC & Ferritin</div>
+          
+        </div>
+        <p class="test-desc">Complete iron status panel. Distinguishes iron-deficiency anemia from anemia of chronic disease and iron overload (hemochromatosis).</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 6 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Folate</div>
+        <div class="test-card-header">
+          <div class="test-name">Serum Folate (Folic Acid)</div>
+         
+        </div>
+        <p class="test-desc">Detects folic acid deficiency. Critical during pregnancy to prevent neural tube defects. Often tested with B12.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">🍽 Fasting preferred</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Calcium</div>
+        <div class="test-card-header">
+          <div class="test-name">Serum Calcium & Phosphorus</div>
+          
+        </div>
+        <p class="test-desc">Evaluates bone metabolism, parathyroid function, and calcium-related disorders including hypercalcemia and hypocalcemia.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">Magnesium</div>
+        <div class="test-card-header">
+          <div class="test-name">Serum Magnesium</div>
+          
+        </div>
+        <p class="test-desc">Assesses magnesium levels — important for cardiac arrhythmias, neuromuscular function, and metabolic health.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 4 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Tumor Markers -->
+  <div class="test-category">
+    <div class="category-title">
+      <div class="category-icon">🔭</div>
+      Tumor Markers & Cancer Screening
+    </div>
+    <div class="tests-grid">
+      <div class="test-card">
+        <div class="test-abbr">PSA</div>
+        <div class="test-card-header">
+          <div class="test-name">Prostate-Specific Antigen</div>
+          
+        </div>
+        <p class="test-desc">Screens for prostate cancer and monitors treatment. Elevated PSA may also indicate prostatitis or benign prostatic hyperplasia.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">AFP</div>
+       
+      
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">CEA</div>
+        <div class="test-card-header">
+          <div class="test-name">Carcinoembryonic Antigen</div>
+          
+        </div>
+        <p class="test-desc">Monitors colorectal cancer treatment response and recurrence. Elevated in several GI malignancies and heavy smokers.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="test-abbr">CA 125</div>
+        <div class="test-card-header">
+          <div class="test-name">Cancer Antigen 125</div>
+          
+        </div>
+        <p class="test-desc">Primary marker for ovarian cancer monitoring. Elevated in endometriosis, uterine fibroids, and other pelvic inflammatory conditions.</p>
+        <div class="test-meta">
+          <span class="test-meta-item">⏱ 8 hrs</span>
+          <span class="test-meta-item">💉 Venous blood</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERENCE TABLE -->
+<section class="ref-section" id="reference">
+  <div class="section-label">Reference Ranges</div>
+  <h2 class="section-title">Normal Blood Values — Quick Reference</h2>
+  <p class="section-subtitle">Adult reference ranges. Values may vary by age, sex, and laboratory method. Always interpret results with your physician.</p>
+
+  <table class="ref-table">
+    <thead>
+      <tr>
+        <th>Test</th>
+        <th>Parameter</th>
+        <th>Adult Male Range</th>
+        <th>Adult Female Range</th>
+        <th>Unit</th>
+        <th>Clinical Significance</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Hemoglobin</strong></td>
+        <td>Hb</td>
+        <td><span class="range-pill">13.5 – 17.5</span></td>
+        <td><span class="range-pill">12.0 – 16.0</span></td>
+        <td>g/dL</td>
+        <td>Low = anemia; High = polycythemia</td>
+      </tr>
+      <tr>
+        <td><strong>RBC Count</strong></td>
+        <td>RBC</td>
+        <td><span class="range-pill">4.2 – 5.4</span></td>
+        <td><span class="range-pill">3.6 – 5.0</span></td>
+        <td>×10⁶/μL</td>
+        <td>Reflects erythropoiesis; correlates with Hb</td>
+      </tr>
+      <tr>
+        <td><strong>WBC Count</strong></td>
+        <td>WBC</td>
+        <td colspan="2"><span class="range-pill">4.5 – 11.0</span></td>
+        <td>×10³/μL</td>
+        <td>High = infection/inflammation; Low = immunosuppression</td>
+      </tr>
+      <tr>
+        <td><strong>Platelets</strong></td>
+        <td>PLT</td>
+        <td colspan="2"><span class="range-pill">150 – 400</span></td>
+        <td>×10³/μL</td>
+        <td>Low = bleeding risk; High = thrombocytosis</td>
+      </tr>
+      <tr>
+        <td><strong>Fasting Blood Sugar</strong></td>
+        <td>FBS</td>
+        <td colspan="2"><span class="range-pill">70 – 100</span></td>
+        <td>mg/dL</td>
+        <td>>126 = diabetes; 100–125 = pre-diabetes</td>
+      </tr>
+      <tr>
+        <td><strong>HbA1c</strong></td>
+        <td>A1c</td>
+        <td colspan="2"><span class="range-pill">&lt; 5.7%</span></td>
+        <td>%</td>
+        <td>5.7–6.4% pre-DM; ≥6.5% = diabetes</td>
+      </tr>
+      <tr>
+        <td><strong>Total Cholesterol</strong></td>
+        <td>TC</td>
+        <td colspan="2"><span class="range-pill">&lt; 200</span></td>
+        <td>mg/dL</td>
+        <td>200–239 borderline; ≥240 high risk</td>
+      </tr>
+      <tr>
+        <td><strong>LDL Cholesterol</strong></td>
+        <td>LDL-C</td>
+        <td colspan="2"><span class="range-pill">&lt; 100</span></td>
+        <td>mg/dL</td>
+        <td>Optimal &lt;70 in high CV risk patients</td>
+      </tr>
+      <tr>
+        <td><strong>HDL Cholesterol</strong></td>
+        <td>HDL-C</td>
+        <td><span class="range-pill">&gt; 40</span></td>
+        <td><span class="range-pill">&gt; 50</span></td>
+        <td>mg/dL</td>
+        <td>Higher is protective; low = CV risk</td>
+      </tr>
+      <tr>
+        <td><strong>Triglycerides</strong></td>
+        <td>TG</td>
+        <td colspan="2"><span class="range-pill">&lt; 150</span></td>
+        <td>mg/dL</td>
+        <td>≥200 high; ≥500 pancreatitis risk</td>
+      </tr>
+      <tr>
+        <td><strong>Creatinine</strong></td>
+        <td>Cr</td>
+        <td><span class="range-pill">0.7 – 1.3</span></td>
+        <td><span class="range-pill">0.5 – 1.0</span></td>
+        <td>mg/dL</td>
+        <td>High = impaired kidney filtration (GFR↓)</td>
+      </tr>
+      <tr>
+        <td><strong>Uric Acid</strong></td>
+        <td>UA</td>
+        <td><span class="range-pill">3.4 – 7.0</span></td>
+        <td><span class="range-pill">2.4 – 5.7</span></td>
+        <td>mg/dL</td>
+        <td>High = gout, kidney stone risk</td>
+      </tr>
+      <tr>
+        <td><strong>ALT (SGPT)</strong></td>
+        <td>ALT</td>
+        <td><span class="range-pill">7 – 55</span></td>
+        <td><span class="range-pill">7 – 45</span></td>
+        <td>U/L</td>
+        <td>Liver-specific; elevated in hepatitis, fatty liver</td>
+      </tr>
+      <tr>
+        <td><strong>AST (SGOT)</strong></td>
+        <td>AST</td>
+        <td colspan="2"><span class="range-pill">10 – 40</span></td>
+        <td>U/L</td>
+        <td>Elevated in liver, heart, muscle injury</td>
+      </tr>
+      <tr>
+        <td><strong>TSH</strong></td>
+        <td>TSH</td>
+        <td colspan="2"><span class="range-pill">0.4 – 4.0</span></td>
+        <td>mIU/L</td>
+        <td>High = hypothyroid; Low = hyperthyroid</td>
+      </tr>
+      <tr>
+        <td><strong>Vitamin D</strong></td>
+        <td>25-OH Vit D</td>
+        <td colspan="2"><span class="range-pill">30 – 100</span></td>
+        <td>ng/mL</td>
+        <td>&lt;20 deficient; 20–29 insufficient</td>
+      </tr>
+      <tr>
+        <td><strong>CRP</strong></td>
+        <td>CRP</td>
+        <td colspan="2"><span class="range-pill">&lt; 10</span></td>
+        <td>mg/L</td>
+        <td>&gt;10 = active inflammation or infection</td>
+      </tr>
+      <tr>
+        <td><strong>INR</strong></td>
+        <td>INR</td>
+        <td colspan="2"><span class="range-pill">0.8 – 1.2</span></td>
+        <td>ratio</td>
+        <td>Therapeutic 2–3 on warfarin therapy</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages-section" id="packages">
+  <div class="section-label">Health Packages</div>
+  <h2 class="section-title">Choose Your Health Panel</h2>
+  <p class="section-subtitle">Bundled test packages at a significant discount versus individual test pricing.</p>
+
+  <div class="packages-grid">
+    <div class="package-card">
+      <div class="pkg-name">Basic Wellness</div>
+      <div class="pkg-count">8 tests included</div>
+      <div class="pkg-price">
+       
+        <span class="pkg-price-period">/ person</span>
+      </div>
+      <ul class="pkg-tests">
+        <li><div class="check-icon">✓</div> Complete Blood Count (CBC)</li>
+        <li><div class="check-icon">✓</div> Fasting Blood Sugar</li>
+        <li><div class="check-icon">✓</div> Lipid Profile</li>
+        <li><div class="check-icon">✓</div> Kidney Function Test</li>
+        <li><div class="check-icon">✓</div> Urine Routine & Microscopy</li>
+        <li><div class="check-icon">✓</div> ESR</li>
+        <li><div class="check-icon">✓</div> Serum Calcium</li>
+        <li><div class="check-icon">✓</div> BMI Assessment</li>
+      </ul>
+      <a href="#contact" class="btn-pkg">Book Basic</a>
+    </div>
+
+    <div class="package-card featured">
+      <div class="featured-tag">Most Popular</div>
+      <div class="pkg-name">Advanced Health</div>
+      <div class="pkg-count">18 tests included</div>
+      <div class="pkg-price">
+        
+        <span class="pkg-price-period">/ person</span>
+      </div>
+      <ul class="pkg-tests">
+        <li><div class="check-icon">✓</div> CBC with Differential</li>
+        <li><div class="check-icon">✓</div> HbA1c + Fasting Glucose</li>
+        <li><div class="check-icon">✓</div> Full Lipid Panel</li>
+        <li><div class="check-icon">✓</div> Liver Function Test (LFT)</li>
+        <li><div class="check-icon">✓</div> Kidney Function Test (KFT)</li>
+        <li><div class="check-icon">✓</div> Thyroid Panel (TSH, T3, T4)</li>
+        <li><div class="check-icon">✓</div> Vitamin D & B12</li>
+        <li><div class="check-icon">✓</div> Iron Studies + Ferritin</li>
+        <li><div class="check-icon">✓</div> hs-CRP + ESR</li>
+        <li><div class="check-icon">✓</div> Electrolytes</li>
+      </ul>
+      <a href="#contact" class="btn-pkg btn-pkg-solid">Book Advanced</a>
+    </div>
+
+    <div class="package-card">
+      <div class="pkg-name">Executive Full Body</div>
+      <div class="pkg-count">35+ tests included</div>
+      <div class="pkg-price">
+        
+        <span class="pkg-price-num"></span>
+        <span class="pkg-price-period">/ person</span>
+      </div>
+      <ul class="pkg-tests">
+        <li><div class="check-icon">✓</div> Everything in Advanced</li>
+        <li><div class="check-icon">✓</div> Hormone Panel (Cortisol, DHEA)</li>
+        <li><div class="check-icon">✓</div> Tumor Markers (PSA/CEA/AFP)</li>
+        <li><div class="check-icon">✓</div> Coagulation Studies (PT/INR, APTT)</li>
+        <li><div class="check-icon">✓</div> HBsAg, Anti-HCV, HIV screening</li>
+        <li><div class="check-icon">✓</div> Urine Culture & Sensitivity</li>
+        <li><div class="check-icon">✓</div> Magnesium, Zinc, Folate</li>
+        <li><div class="check-icon">✓</div> Physician consultation included</li>
+      </ul>
+      <a href="#contact" class="btn-pkg">Book Executive</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <div class="section-label">Process</div>
+  <h2 class="section-title">Simple, Fast, Reliable</h2>
+  <p class="section-subtitle">Getting tested takes just minutes. We handle everything from sample collection to digital report delivery.</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Book Online</h4>
+      <p>Choose your tests or package, select your preferred time slot, and opt for home collection or lab visit.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Sample Collection</h4>
+      <p>Our certified phlebotomist collects your blood sample at home or at our lab — safely and comfortably.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Lab Analysis</h4>
+      <p>Your sample is processed on our automated analyzers under strict QC protocols by trained lab technologists.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Get Results</h4>
+      <p>Receive verified, signed digital reports via email and SMS. Download from our secure patient portal anytime.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-info">
+    <div class="section-label">Contact Us</div>
+    <h3>Reach Us Anytime</h3>
+    <div class="contact-row">
+      <div class="contact-icon-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" color="var(--teal-light)">
+          <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-row-label">Address</div>
+        <div class="contact-row-val">Trimurti pathology sewa <br/>Nepal<br/>Lalitpur, pulchowk</div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div class="contact-icon-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" color="var(--teal-light)">
+          <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-row-label">Phone</div>
+        <div class="contact-row-val">+977 9860265463, 015447453 (Lab)<br/>+977-9860265463, 015447453 (Home Collection)</div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div class="contact-icon-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" color="var(--teal-light)">
+          <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-row-label">Email</div>
+        <div class="contact-row-val">trimurthipsewa@gmail.com<br/>trimurthipsewa@gmail.com</div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div class="contact-icon-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" color="var(--teal-light)">
+          <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+        </svg>
+      </div>
+      <div>
+        <div class="contact-row-label">Working Hours</div>
+        <div class="contact-row-val">Sunday – Saturday: 8:00 AM – 7:00 PM<br/>Emergency: 24 / 7</div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="booking-form">
+      <h4>Book an Appointment</h4>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Name" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Surname" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="+977-98XXXXXXXX" />
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="you@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Test / Package</label>
+        <select>
+          <option>Select a test or package...</option>
+          <option>Basic Wellness Package ($00)</option>
+          <option>Advanced Health Package ($0)</option>
+          <option>Executive Full Body ($0)</option>
+          <option>Complete Blood Count (CBC)</option>
+          <option>HbA1c (Glycated Hemoglobin)</option>
+          <option>Lipid Profile</option>
+          <option>Liver Function Test</option>
+          <option>Thyroid Panel (TSH, T3, T4)</option>
+          <option>Vitamin D (25-OH)</option>
+          <option>Other (Please specify)</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date" />
+        </div>
+        <div class="form-group">
+          <label>Collection Mode</label>
+          <select>
+            <option>Home Collection</option>
+            <option>Visit Lab</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-book">Confirm Appointment →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <div class="nav-logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" width="18" height="18">
+          <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+        </svg>
+      </div>
+      <div class="logo-text">Medi<span>Core</span></div>
+    </div>
+    <p>Trusted clinical diagnostics since 2000 A.D. Accurate, affordable, and accessible blood testing for every family.</p>
+  </div>
+  <div>
+    <h5>Tests</h5>
+    <ul>
+      <li><a href="#tests">CBC & Hematology</a></li>
+      <li><a href="#tests">Biochemistry</a></li>
+      <li><a href="#tests">Hormones</a></li>
+      <li><a href="#tests">Coagulation</a></li>
+      <li><a href="#tests">Tumor Markers</a></li>
+      <li><a href="#tests">Vitamins & Minerals</a></li>
+    </ul>
+  </div>
+  <div>
+    <h5>Services</h5>
+    <ul>
+      <li><a href="#packages">Health Packages</a></li>
+      <li><a href="#how">Home Collection</a></li>
+      <li><a href="#">Corporate Health</a></li>
+      <li><a href="#">Online Reports</a></li>
+      <li><a href="#">Doctor Referrals</a></li>
+    </ul>
+  </div>
+  <div>
+    <h5>Legal</h5>
+    <ul>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms of Service</a></li>
+      <li><a href="#">Accreditation</a></li>
+      <li><a href="#">Report Verification</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="footer-bottom">
+  <p>© Trimurti pathology sewa . All rights reserved.</p>
+  <div class="accred-badges">
+   
+</div>
+
+</body>
+</html>
